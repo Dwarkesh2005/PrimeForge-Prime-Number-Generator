@@ -1,0 +1,25 @@
+{
+  "name": "primeforge",
+  "version": "1.0.0",
+  "description": "Simple, efficient prime number generator with CLI and REST API.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "cli": "node src/cli.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "primes",
+    "sieve-of-eratosthenes",
+    "segmented-sieve",
+    "express",
+    "sqlite"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
